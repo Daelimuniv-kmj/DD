@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기 아케이드",
+  "description": "단일 index.html로 동작하는 30초 아케이드 잔디밭 두더지 잡기 게임 (닉네임 · 최고점수 · 브라우저 랭킹)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
